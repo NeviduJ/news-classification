@@ -1,7 +1,7 @@
-# README
+# News Classification Project
 
 ## Overview
-This repository contains a comprehensive set of Natural Language Processing (NLP) tasks, including dataset analysis, tokenization, text classification, and contextual embeddings. All steps and results are documented in the notebook `Solution_Group8.ipynb`.
+This repository contains a comprehensive set of Natural Language Processing (NLP) tasks focused on news article classification. It includes dataset analysis, tokenization, feature extraction, model training, and contextual embeddings. All steps and results are documented in the notebook `Solution_Group8.ipynb`.
 
 ## Datasets
 - **WikiText-2:** Located in the `wikitext-2` folder. Contains English Wikipedia articles for language modeling and tokenization experiments.
@@ -19,7 +19,7 @@ This repository contains a comprehensive set of Natural Language Processing (NLP
   - WordPiece Tokenization
 - **Comparison:** Evaluates effectiveness, vocabulary reduction, and semantic preservation for each scheme.
 
-## Task 2: Text Classification Dataset & Preprocessing
+## Task 2: News Classification Dataset & Preprocessing
 - **Dataset:** Reuters
 - **Analysis:** Examines category distribution, word counts, and data splits.
 - **Preprocessing:**
